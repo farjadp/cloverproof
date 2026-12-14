@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "pg": "^8.23.1",
     "qrcode": "^1.5.4",
     "react": "19.3.1",
@@ -30,7 +30,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.5",
     "typescript": "^5"
   }
